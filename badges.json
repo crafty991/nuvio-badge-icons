@@ -60,7 +60,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-4k.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-4k.svg",
       "isEnabled": true,
       "groupId": "gr"
     },
@@ -73,7 +73,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-1080p.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-1080p.svg",
       "isEnabled": true,
       "groupId": "gr"
     },
@@ -86,7 +86,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-720p.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-720p.svg",
       "isEnabled": true,
       "groupId": "gr"
     },
@@ -99,7 +99,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-576p.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-576p.svg",
       "isEnabled": true,
       "groupId": "gr"
     },
@@ -112,7 +112,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-480p.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-480p.svg",
       "isEnabled": true,
       "groupId": "gr"
     },
@@ -125,7 +125,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-360p.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-360p.svg",
       "isEnabled": true,
       "groupId": "gr"
     },
@@ -138,7 +138,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-240p.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-240p.svg",
       "isEnabled": true,
       "groupId": "gr"
     },
@@ -151,7 +151,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-DV.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-DV.svg",
       "isEnabled": true,
       "groupId": "gv"
     },
@@ -164,7 +164,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-HDR10Plus.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-HDR10Plus.svg",
       "isEnabled": true,
       "groupId": "gv"
     },
@@ -179,7 +179,7 @@
       "tagStyle": "bordered",
       "isEnabled": true,
       "groupId": "gv",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-HDR10.svg"
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-HDR10.svg"
     },
     {
       "type": "filter",
@@ -190,7 +190,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-HDR.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-HDR.svg",
       "isEnabled": true,
       "groupId": "gv"
     },
@@ -203,7 +203,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-IMAX-enhanced.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-IMAX-enhanced.svg",
       "isEnabled": true,
       "groupId": "gv"
     },
@@ -216,7 +216,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-IMAX.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-IMAX.svg",
       "isEnabled": true,
       "groupId": "gv"
     },
@@ -229,7 +229,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-SDR.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-SDR.svg",
       "isEnabled": true,
       "groupId": "gv"
     },
@@ -255,7 +255,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-Atmos.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-Atmos.svg",
       "isEnabled": true,
       "groupId": "ga"
     },
@@ -268,7 +268,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-TrueHD.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-TrueHD.svg",
       "isEnabled": true,
       "groupId": "ga"
     },
@@ -281,7 +281,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-dtsx.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-dtsx.svg",
       "isEnabled": true,
       "groupId": "ga"
     },
@@ -294,7 +294,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-dtshdma.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-dtshdma.svg",
       "isEnabled": true,
       "groupId": "ga"
     },
@@ -307,7 +307,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-dtshd.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-dtshd.svg",
       "isEnabled": true,
       "groupId": "ga"
     },
@@ -320,7 +320,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-dts.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-dts.svg",
       "isEnabled": true,
       "groupId": "ga"
     },
@@ -333,7 +333,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-DDPLUS.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-DDPLUS.svg",
       "isEnabled": true,
       "groupId": "ga"
     },
@@ -346,7 +346,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-DD.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-DD.svg",
       "isEnabled": true,
       "groupId": "ga"
     },
@@ -359,7 +359,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-remux.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-remux.svg",
       "isEnabled": true,
       "groupId": "gq"
     },
@@ -372,7 +372,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-bluray.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-bluray.svg",
       "isEnabled": true,
       "groupId": "gq"
     },
@@ -385,7 +385,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-webdl.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-webdl.svg",
       "isEnabled": true,
       "groupId": "gq"
     },
@@ -398,7 +398,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-webrip.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-webrip.svg",
       "isEnabled": true,
       "groupId": "gq"
     },
@@ -411,7 +411,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-HDTV.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-HDTV.svg",
       "isEnabled": true,
       "groupId": "gq"
     },
@@ -424,7 +424,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-DVDScr.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-DVDScr.svg",
       "isEnabled": true,
       "groupId": "gq"
     },
@@ -437,7 +437,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-DVDRip.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-DVDRip.svg",
       "isEnabled": true,
       "groupId": "gq"
     },
@@ -450,7 +450,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-CAM.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-CAM.svg",
       "isEnabled": true,
       "groupId": "gq"
     },
@@ -463,7 +463,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-R5.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-R5.svg",
       "isEnabled": true,
       "groupId": "gq"
     },
@@ -476,7 +476,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-SeaDex.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-SeaDex.svg",
       "isEnabled": true,
       "groupId": "gq"
     },
@@ -489,7 +489,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-HEVC.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-HEVC.svg",
       "isEnabled": true,
       "groupId": "gco"
     },
@@ -502,7 +502,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-H264.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-H264.svg",
       "isEnabled": true,
       "groupId": "gco"
     },
@@ -515,7 +515,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-AV1.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-AV1.svg",
       "isEnabled": true,
       "groupId": "gco"
     },
@@ -528,7 +528,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-XviD.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-XviD.svg",
       "isEnabled": true,
       "groupId": "gco"
     },
@@ -541,7 +541,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-71.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-71.svg",
       "isEnabled": true,
       "groupId": "gc"
     },
@@ -554,7 +554,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-61.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-61.svg",
       "isEnabled": true,
       "groupId": "gc"
     },
@@ -567,7 +567,7 @@
       "borderColor": "#00000000",
       "textColor": "#FFFFFF",
       "tagStyle": "bordered",
-      "imageURL": "https://cdn.jsdelivr.net/gh/sweatycab/nuvio-minimalist-badges@main/badges/white-51.svg",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/white-51.svg",
       "isEnabled": true,
       "groupId": "gc"
     },
