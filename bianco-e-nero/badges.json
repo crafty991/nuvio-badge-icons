@@ -248,6 +248,19 @@
     },
     {
       "type": "filter",
+      "id": "8bit",
+      "name": "8bit",
+      "pattern": "(?i)\\b(8[\\s._-]?bit|8b)\\b",
+      "tagColor": "#00000000",
+      "borderColor": "#00000000",
+      "textColor": "#FFFFFF",
+      "tagStyle": "bordered",
+      "imageURL": "https://raw.githubusercontent.com/crafty991/nuvio-badge-icons/main/bianco-e-nero/icons/8bit.svg",
+      "isEnabled": true,
+      "groupId": "gv"
+    },
+    {
+      "type": "filter",
       "id": "q-remux",
       "name": "Remux",
       "pattern": "(?i)\\b(?:bd|uhd)?[\\s._-]?remux\\b",
